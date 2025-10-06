@@ -1,0 +1,36 @@
+[
+  {
+    "title": "JavaScript Basics",
+    "description": "Short quiz for JS fundamentals"
+  },
+  {
+    "text": "What is the output of 2 + '2' in JavaScript?",
+    "options": ["4", "'22'", "NaN", "undefined"],
+    "correctOptionIndex": 1
+  },
+  {
+    "text": "Which keyword is used to declare a constant variable?",
+    "options": ["let", "var", "const", "static"],
+    "correctOptionIndex": 2
+  },
+  {
+    "text": "What is the type of null in JavaScript?",
+    "options": ["'object'", "'null'", "'undefined'", "'number'"],
+    "correctOptionIndex": 0
+  },
+  {
+    "text": "Which method is used to convert JSON string to an object?",
+    "options": [
+      "JSON.toObject()",
+      "JSON.parse()",
+      "JSON.stringify()",
+      "parse.JSON()"
+    ],
+    "correctOptionIndex": 1
+  },
+  {
+    "text": "What will be logged: console.log(typeof NaN);",
+    "options": ["'NaN'", "'undefined'", "'object'", "'number'"],
+    "correctOptionIndex": 3
+  }
+]

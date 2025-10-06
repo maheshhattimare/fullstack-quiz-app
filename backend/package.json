@@ -1,0 +1,27 @@
+{
+    "name": "backend",
+    "version": "1.0.0",
+    "description": "Full stack online quiz app",
+    "license": "ISC",
+    "author": "Mahesh",
+    "type": "module",
+    "main": "server.js",
+    "scripts": {
+        "test": "cross-env NODE_ENV=test MONGO_URL=unused node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand",
+        "dev": "nodemon server.js",
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "mongoose": "^8.19.0",
+        "nodemon": "^3.1.10"
+    },
+    "devDependencies": {
+        "cross-env": "^7.0.3",
+        "jest": "^29.7.0",
+        "mongodb-memory-server": "^10.2.2",
+        "supertest": "^7.1.4"
+    }
+}
