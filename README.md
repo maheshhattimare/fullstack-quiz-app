@@ -6,6 +6,15 @@
 - Backend: Node.js, Express, MongoDB (Mongoose).
 - Frontend: React (Vite), Tailwind.
 
+### 🚀 Visit the Website
+
+🔗 [Quiz App](https://fullstack-quiz-app-frontend.vercel.app/)
+
+> ⚠️ **Note:**  
+> The backend for this project is hosted on **Render** using a free tier. Free instances on Render go into sleep mode after a period of inactivity.  
+> As a result, the app may take **15–30 seconds** to load when accessed after being idle.  
+> Please be patient — the server will start up shortly and the app will load as expected.
+
 ### Prerequisites
 
 - Node.js 18+
